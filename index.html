@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANN MNIST Handwritten Digit Recognition</title>
+  <meta name="description" content="A hands-on Artificial Neural Network practical for handwritten digit recognition using the MNIST dataset and TensorFlow/Keras.">
+  <style>
+    :root { --bg:#0b1020; --panel:#141c31; --text:#eef2ff; --muted:#a8b3cf; --accent:#7c9cff; --accent2:#65e6c2; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; background:radial-gradient(circle at 15% 5%,#1c2c50 0,transparent 35%),var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { width:min(1000px,92%); margin:auto; }
+    header { padding:72px 0 44px; }
+    .eyebrow { color:var(--accent2); text-transform:uppercase; letter-spacing:.14em; font-size:.82rem; font-weight:700; }
+    h1 { font-size:clamp(2rem,5vw,3.5rem); line-height:1.1; margin:14px 0; }
+    header p { max-width:700px; color:var(--muted); font-size:1.1rem; }
+    .buttons { display:flex; gap:12px; flex-wrap:wrap; margin-top:24px; }
+    a.btn { text-decoration:none; border-radius:10px; padding:12px 18px; font-weight:700; display:inline-block; }
+    .primary { background:var(--accent); color:#0a1020; }
+    .secondary { border:1px solid #34415f; color:var(--text); background:#111a2d; }
+    section { margin:22px 0; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+    .card { background:rgba(20,28,49,.88); border:1px solid #283551; border-radius:16px; padding:22px; }
+    h2 { margin-top:0; font-size:1.5rem; }
+    h3 { margin-top:0; }
+    .card p, li { color:var(--muted); }
+    .tag { display:inline-block; padding:5px 10px; border:1px solid #354465; border-radius:999px; color:#cbd7f5; margin:4px 4px 0 0; font-size:.86rem; }
+    .steps { counter-reset:step; list-style:none; padding:0; }
+    .steps li { counter-increment:step; margin:12px 0; padding:14px 14px 14px 52px; background:#111a2d; border:1px solid #283551; border-radius:12px; position:relative; }
+    .steps li::before { content:counter(step); position:absolute; left:15px; top:13px; width:26px; height:26px; border-radius:50%; background:var(--accent); color:#0b1020; font-weight:800; display:grid; place-items:center; }
+    footer { padding:30px 0 45px; color:var(--muted); text-align:center; }
+    code { color:#a8c1ff; }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="eyebrow">Machine Learning · Practical Notebook</div>
+    <h1>ANN for Handwritten Digit Recognition</h1>
+    <p>Explore how an Artificial Neural Network learns to recognize handwritten digits from the MNIST dataset using TensorFlow and Keras.</p>
+    <div class="buttons">
+      <a class="btn primary" href="01_ANN_MNIST.ipynb">Open Notebook</a>
+      <a class="btn secondary" href="https://github.com/">GitHub Repository</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="grid">
+      <article class="card"><h3>Dataset</h3><p>MNIST handwritten digits: grayscale images of digits 0–9, each sized 28 × 28 pixels.</p></article>
+      <article class="card"><h3>Model</h3><p>Feed-forward ANN with a Flatten layer, Dense hidden layer, Dropout, and a 10-class Softmax output.</p></article>
+      <article class="card"><h3>Tools</h3><p>Python, TensorFlow/Keras, NumPy, Pandas, Matplotlib, and Scikit-learn.</p></article>
+    </section>
+    <section class="card">
+      <h2>Learning Objectives</h2>
+      <ul>
+        <li>Understand input, hidden, and output layers in an ANN.</li>
+        <li>Load and normalize the MNIST dataset.</li>
+        <li>Build and train a feed-forward neural network using Keras.</li>
+        <li>Evaluate the model on test data and interpret results.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Model Workflow</h2>
+      <ol class="steps">
+        <li>Load MNIST training and testing images and labels.</li>
+        <li>Normalize pixel values from 0–255 to the 0–1 range.</li>
+        <li>Flatten each 28 × 28 image into a vector.</li>
+        <li>Train the ANN using Dense layers and Dropout.</li>
+        <li>Evaluate test performance and review predictions.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2>Technology Stack</h2>
+      <span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">MNIST</span><span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span><span class="tag">Scikit-learn</span><span class="tag">Google Colab</span>
+    </section>
+    <section class="card">
+      <h2>Run the Notebook</h2>
+      <p>Open the notebook in GitHub or download it and run it in Jupyter Notebook/Google Colab. Execute the cells in order. The notebook trains the model and reports evaluation metrics; results depend on the runtime and should be recorded from an actual execution.</p>
+      <div class="buttons"><a class="btn primary" href="https://colab.research.google.com/">Open Google Colab</a><a class="btn secondary" href="01_ANN_MNIST.ipynb">View Notebook File</a></div>
+    </section>
+  </main>
+  <footer class="wrap">ANN · MNIST Handwritten Digit Recognition | Educational practical</footer>
+</body>
+</html>
